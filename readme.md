@@ -1,14 +1,8 @@
-# TP 3 – Formulaire
+# TP 3 – Les formulaires en Symfony
 
 ## Description
-Ce projet est une implémentation d’un formulaire Symfony (personnalise) basé sur une page produit cart.
-
-## Fonctionnalités
-- Affichage d’un produit
-- Formulaire Symfony avec quantité et couleur
-- Formulaire personnalisé
-- configure les options par défaut pour FormType.
+Ce projet implémente une page produit avec un formulaire Symfony personnalisé. Le code HTML statique a été transformé en utilisant les Form Types et la personnalisation via Twig.
 
 ## Created by
-Oussama BOUIKOURDASSEN
+Chaimae Lefrouji
 EHEI – 2025/2026

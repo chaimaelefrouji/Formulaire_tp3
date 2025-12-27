@@ -22,7 +22,7 @@ class FormulaireArticleType extends AbstractType
                 'value' => 1
             ]
         ])->add(child: 'color',type: ChoiceType::class,options: [
-            'label' => 'Color',
+            'label' => 'Select Color',
             'choices' => [
                 'Matte Black' => 'black',
                 'Pearl White' => 'white',
